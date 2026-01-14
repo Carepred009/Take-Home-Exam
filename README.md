@@ -1,4 +1,4 @@
-How to use the
+How to use the Take home exam
 
 1. Clone the Django project from GitHub
 Open PyCharm.
