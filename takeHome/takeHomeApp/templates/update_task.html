@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h2>Update Task</h2>
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" name="title" value="{{ task.title }}" required>
+    <br><br>
+    <textarea name="description">{{ task.description }}</textarea>
+    <br><br>
+    <label>
+        <input type="checkbox" name="is_completed" {% if task.is_completed %}checked{% endif %}>
+        Mark as completed
+    </label>
+    <br><br>
+    <button type="submit">Save Changes</button>
+    <a href="{% url 'task_list' %}">Cancel</a>
+</form>
+</body>
+</html>
